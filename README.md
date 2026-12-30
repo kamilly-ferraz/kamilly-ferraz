@@ -97,6 +97,8 @@ Toda escolha tem um custo. Clique em um cartão para ver a decisão no projeto.
 <img src="assets/experiencia.svg" width="100%" alt="Engenheira de IA na Funil Faixa Preta desde abril de 2026. Desenvolvedora full stack e fundadora da KeyAI Solutions desde janeiro de 2024. Administrador de infraestrutura de fevereiro de 2025 a março de 2026, com criação do NOC e do SOC. Analista de infraestrutura de fevereiro a setembro de 2025.">
 </picture></a>
 
+Na infraestrutura, também cuidei dos chamados no **Jira**, da telefonia no **TW VoIP** e do controle de acesso com **Control iD**. [Ver o que eu fazia](https://github.com/kamilly-ferraz/portfolio/blob/main/infraestrutura/README.md#chamados-telefonia-e-controle-de-acesso)
+
 [Ver os painéis do NOC e do SOC](https://github.com/kamilly-ferraz/portfolio/blob/main/infraestrutura/README.md) e [a prova de cada competência](https://github.com/kamilly-ferraz/portfolio/blob/main/experiencia.md).
 
 Clique em um cartão para abrir a credencial no site de quem emitiu.
@@ -114,5 +116,5 @@ Clique em um cartão para abrir a credencial no site de quem emitiu.
 
 <picture>
 <source media="(max-width: 600px)" srcset="assets/tecnologias-celular.svg">
-<img src="assets/tecnologias.svg" width="100%" alt="Modelos e voz: OpenAI, Claude, Gemini, ElevenLabs. Agentes e RAG: n8n, LangChain, Function calling, Embeddings, pgvector. Dados e memória: Supabase, PostgreSQL, Redis, SQLite, pandas, Streamlit, Plotly. Servidor: Python, FastAPI, Deno, Bun, Java, Spring Boot, RabbitMQ, Swagger. Interface: React, TypeScript, Tailwind CSS, shadcn/ui, Radix UI, TanStack Query, React Hook Form, Zod, Vite, Angular. Canais: WhatsApp API, Twilio, SIP e Asterisk, Brevo, Meta Ads, Google Ads. Integrações: Google Agenda, Meet, Drive, Planilhas, Outlook, ClickUp, GoHighLevel, RD Station, ASAAS, Hotmart. Infraestrutura: Docker, Grafana, Zabbix, Wazuh, Vercel, GitHub, GitHub Actions, Sentry. Testes: Vitest, Testing Library, Playwright, ESLint.">
+<img src="assets/tecnologias.svg" width="100%" alt="Modelos e voz: OpenAI, Claude, Gemini, ElevenLabs. Agentes e RAG: n8n, LangChain, Function calling, Embeddings, pgvector. Dados e memória: Supabase, PostgreSQL, Redis, SQLite, pandas, Streamlit, Plotly. Servidor: Python, FastAPI, Deno, Bun, Java, Spring Boot, RabbitMQ, Swagger. Interface: React, TypeScript, Tailwind CSS, shadcn/ui, Radix UI, TanStack Query, React Hook Form, Zod, Vite, Angular. Canais: WhatsApp API, Twilio, VoIP, SIP e Asterisk, Brevo, Meta Ads, Google Ads. Integrações: Google Agenda, Meet, Drive, Planilhas, Outlook, ClickUp, GoHighLevel, RD Station, ASAAS, Hotmart. Infraestrutura: Docker, Grafana, Zabbix, Wazuh, Jira, Control iD, Vercel, GitHub, GitHub Actions, Sentry. Testes: Vitest, Testing Library, Playwright, ESLint.">
 </picture>
