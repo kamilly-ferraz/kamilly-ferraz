@@ -17,12 +17,12 @@ Projeto e desenvolvo agentes de IA que trabalham dentro dos sistemas da empresa.
 
 <picture>
 <source media="(max-width: 600px)" srcset="assets/impacto-celular.svg">
-<img src="assets/impacto.svg" width="100%" alt="R$ 20 mil por ano é o que custaria pagar uma pessoa só para digitar o que a IA escreve. Em 52 dias foram 131 horas, ou 16 dias de trabalho, ou R$ 2.895 em salário. Estimativa pelo salário médio de pré-vendas; o uso da IA é pago à parte. A IA responde em 35 segundos, na mediana. 8.158 mensagens escritas pela IA. 35% das mensagens chegaram fora do horário comercial. 308 de 782 contatos voltaram a escrever após um follow-up.">
+<img src="assets/impacto.svg" width="100%" alt="35 segundos é o tempo típico para a IA responder um cliente. 94% das respostas saíram em até 1 minuto. 906 de 944 respostas fora do horário comercial foram da IA. 308 de 782 contatos voltaram a escrever até 3 dias após um follow-up.">
 </picture>
 
 Na gestão da agência, **o Notion foi cancelado**: 3.558 tarefas, 7.987 páginas e 4.470 arquivos passaram para o CRM.
 
-<sub>Valor estimado e medidas do CRM, em 52 dias: de 9 de novembro a 30 de dezembro de 2026. [Ver a conta completa](https://github.com/kamilly-ferraz/portfolio#impacto-real)</sub>
+<sub>Medido no CRM, em 52 dias: de 9 de novembro a 30 de dezembro de 2026. [Ver como foi medido](https://github.com/kamilly-ferraz/portfolio#impacto-real)</sub>
 
 ## O Copiloto em ação
 
