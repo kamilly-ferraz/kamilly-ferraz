@@ -1,6 +1,6 @@
 <picture>
 <source media="(max-width: 600px)" srcset="assets/abertura-celular.svg">
-<img src="assets/abertura.svg" width="100%" alt="Foto de Kamilly Ferraz sendo escaneada. Engenheira de IA. Minhas IAs atendem o telefone, marcam reunião e mexem no sistema. 21 agentes de IA e 79 automações. Abaixo, um gráfico com 581 commits em 88 dias, de maio a dezembro de 2026.">
+<img src="assets/abertura.svg" width="100%" alt="Foto de Kamilly Ferraz sendo escaneada. Engenheira de IA. Minhas IAs atendem o telefone, marcam reunião e mexem no sistema. 21 agentes de IA e 79 automações.">
 </picture>
 
 <p align="center">
@@ -10,8 +10,6 @@
 </p>
 
 Projeto e desenvolvo agentes de IA que trabalham dentro dos sistemas da empresa. O modelo decide o próximo passo, e o código garante as regras.
-
-<sub>Commits assinados com o meu nome em 5 repositórios privados da agência, sem contar merges, até 30 de dezembro de 2026. Por serem privados, eles não entram no gráfico público do GitHub.</sub>
 
 ## Impacto real
 
