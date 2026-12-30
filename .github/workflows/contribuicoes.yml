@@ -1,0 +1,26 @@
+name: Atualiza os quadradinhos de contribuição
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: contribuicoes
+
+jobs:
+  atualiza:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node contribuicoes/atualiza.mjs
+      - name: Publica se houve mudança
+        run: |
+          git diff --quiet -- assets && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Atualiza os quadradinhos de contribuição" -- assets
+          git push

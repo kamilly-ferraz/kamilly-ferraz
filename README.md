@@ -1,6 +1,6 @@
 <picture>
-<source media="(max-width: 600px)" srcset="assets/apresentacao-celular.svg">
-<img src="assets/apresentacao.svg" width="100%" alt="Foto de Kamilly Ferraz sendo escaneada. Engenheira de IA. Minhas IAs atendem o telefone, marcam reunião e mexem no sistema. 21 agentes de IA e 79 automações.">
+<source media="(max-width: 600px)" srcset="assets/cartao-celular.svg">
+<img src="assets/cartao.svg" width="100%" alt="Foto de Kamilly Ferraz sendo escaneada. Engenheira de IA. Minhas IAs atendem o telefone, marcam reunião e mexem no sistema. 21 agentes de IA e 79 automações. Abaixo, o calendário de contribuições no GitHub.">
 </picture>
 
 <p align="center">
