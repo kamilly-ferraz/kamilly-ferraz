@@ -17,14 +17,14 @@ Projeto e desenvolvo agentes de IA que trabalham dentro dos sistemas da empresa.
 
 <picture>
 <source media="(max-width: 600px)" srcset="assets/impacto-celular.svg">
-<img src="assets/impacto.svg" width="100%" alt="A IA responde um cliente em 35 segundos, na mediana, e 94% das respostas saíram em até 1 minuto. 8.158 mensagens escritas pela IA em 1.831 conversas. 35% das mensagens recebidas chegaram fora do horário comercial. 308 de 782 contatos voltaram a escrever até 3 dias após um follow-up.">
+<img src="assets/impacto.svg" width="100%" alt="R$ 20 mil por ano é quanto vale o tempo de escrita que a IA assume pela equipe. Estimativa: 131 horas de digitação em 52 dias, antes do custo da IA. A IA responde em 35 segundos, na mediana. 8.158 mensagens escritas pela IA. 35% das mensagens chegaram fora do horário comercial. 308 de 782 contatos voltaram a escrever após um follow-up.">
 </picture>
 
 O cliente é atendido na hora, mesmo quando a equipe não está. E a conversa que esfriou ganha uma nova chance.
 
 Na gestão da agência, **o Notion foi cancelado**: 3.558 tarefas, 7.987 páginas e 4.470 arquivos passaram para o CRM.
 
-<sub>Medido no CRM, em 51 dias: de 9 de novembro a 30 de dezembro de 2026. [Ver como foi medido](https://github.com/kamilly-ferraz/portfolio#impacto-real)</sub>
+<sub>Valor estimado e medidas do CRM, em 52 dias: de 9 de novembro a 30 de dezembro de 2026. [Ver a conta completa](https://github.com/kamilly-ferraz/portfolio#impacto-real)</sub>
 
 ## A IA que mexe na tela
 
